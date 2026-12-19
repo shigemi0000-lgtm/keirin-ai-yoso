@@ -1,0 +1,81 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#eef1f6;font-family:'Hiragino Sans','Noto Sans JP','Yu Gothic UI','Yu Gothic',sans-serif;line-height:1.5}
+a{color:inherit}
+.top{background:linear-gradient(180deg,#121c33,#0b1220);border-top:5px solid #e8b85a}
+.wrap{max-width:1080px;margin:auto;padding:0 14px}
+header{padding:16px 0 10px;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.brand{color:#e8b85a;font-weight:800;font-size:14px;letter-spacing:.1em}
+h1{margin:2px 0 0;font-size:24px}
+.upd{color:#8d98ad;font-size:12px}
+.daysel{background:#16213a;color:#eef1f6;border:1px solid #2a3858;border-radius:8px;padding:6px 8px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:6px 0 14px}
+.stat{background:#16213a;border-radius:12px;padding:8px 10px;text-align:center}
+.stat b{display:block;font-size:22px;color:#e8b85a}
+.stat span{font-size:12px;color:#8d98ad}
+.tabs{position:sticky;top:0;z-index:5;background:#0b1220f2;backdrop-filter:blur(6px);border-bottom:1px solid #1d2a44}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 14px;scrollbar-width:none}
+.tab{flex:none;border:1px solid #2a3858;background:#121c33;color:#cfd6e4;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;cursor:pointer}
+.tab.on{background:#e8b85a;color:#0b1220;border-color:#e8b85a}
+.tab i{font-style:normal;font-weight:400;opacity:.75;margin-left:4px}
+.sec{display:none;padding:12px 0 40px}.sec.on{display:block}
+.venues{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
+.vchip{border:1px solid #2a3858;background:#121c33;color:#cfd6e4;border-radius:8px;padding:4px 10px;font-size:13px;cursor:pointer}
+.vchip.on{border-color:#e8b85a;color:#e8b85a}
+.vblock{margin:6px 0 18px}
+.vname{font-weight:800;font-size:18px;margin:10px 0 6px;display:flex;align-items:center;gap:8px}
+.vname small{font-weight:400;color:#8d98ad;font-size:12px}
+.rnav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.rnav a{display:inline-block;min-width:42px;text-align:center;border-radius:8px;padding:4px 6px;font-size:13px;text-decoration:none;background:#16213a;color:#8d98ad;border:1px solid #22304e}
+.rnav a.done{color:#0b1220;background:#e8b85a;border-color:#e8b85a;font-weight:700}
+.race{background:#121c33;border:1px solid #1d2a44;border-radius:14px;padding:12px;margin:10px 0;scroll-margin-top:64px}
+.rhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.rhead b{font-size:17px}
+.badge{font-size:12px;border-radius:6px;padding:2px 8px;background:#22304e;color:#8d98ad}
+.badge.done{background:#e8b85a22;color:#e8b85a}
+.summary{margin:6px 0 8px;font-size:14px;color:#dfe4ee;white-space:pre-wrap}
+.imgs{display:grid;grid-template-columns:repeat(2,minmax(0,400px));gap:12px}
+.imgs:has(.res){grid-template-columns:minmax(0,340px) minmax(0,340px) minmax(0,300px)}
+.imgs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.imgs3 img{width:100%;border-radius:10px;cursor:zoom-in;display:block}
+.imgs3 .wait{border:1px dashed #2a3858;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#8d98ad;font-size:13px;min-height:120px;padding:10px;text-align:center}
+.res{background:#0b1220;border-radius:10px;padding:10px 12px;font-size:13px}
+.res-h{color:#e8b85a;font-weight:700;margin:6px 0 4px}
+.res table{width:100%;border-collapse:collapse}
+.res td,.res th{padding:2px 4px;vertical-align:top;text-align:left}
+.res .rk{color:#8d98ad;width:36px}.res .num{font-weight:700;width:24px}.res .mk{color:#e8b85a}
+.res .pays th{color:#8d98ad;font-weight:400;width:56px}
+.our{border-radius:8px;padding:6px 8px;margin-top:6px;background:#16213a}
+.our .pl{float:right;font-weight:700}.our.win .pl{color:#ff7a7a}.our.lose .pl,.our.part .pl{color:#8d98ad}
+.our .hits{color:#cfd6e4;margin-top:2px}
+.imgs img{width:100%;border-radius:10px;cursor:zoom-in;display:block;background:#0b1220}
+.imgs .wait{border:1px dashed #2a3858;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#8d98ad;font-size:13px;min-height:120px;text-align:center;padding:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.item{background:#121c33;border:1px solid #1d2a44;border-radius:14px;padding:10px}
+.item .t{color:#8d98ad;font-size:12px}
+.item .h{font-weight:700;margin:2px 0 6px}
+.item pre{white-space:pre-wrap;font-family:inherit;margin:6px 0 0;color:#dfe4ee;font-size:14px}
+.item img{width:100%;border-radius:10px;cursor:zoom-in;display:block}
+.none{color:#8d98ad;padding:20px 0}
+footer{color:#8d98ad;font-size:12px;padding:20px 0 40px;border-top:1px solid #1d2a44}
+#lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:20;padding:10px}
+#lb img{max-width:100%;max-height:100%;border-radius:8px}
+#lb.on{display:flex}
+@media(max-width:640px){.imgs3{grid-template-columns:1fr}h1{font-size:20px}.stat{padding:6px 4px}.stat b{font-size:18px}.stat span{font-size:10px}.imgs,.imgs:has(.res){grid-template-columns:1fr}
+}
+.stime{font-size:20px;font-weight:800;color:#e8b85a;margin-right:8px}
+.rsub{color:#8d98ad;font-size:13px;flex:1;margin-left:8px}
+.badge.gold{background:#e8b85a;color:#0b1220;font-weight:700}
+.race.past{opacity:.9}
+.showall{margin-left:auto;font-size:13px;color:#8d98ad;display:flex;align-items:center;gap:4px}
+.donehead{color:#8d98ad;margin-top:24px}
+.more{display:none;margin-top:8px;background:none;border:1px solid #2a3858;color:#e8b85a;border-radius:8px;padding:4px 10px;font-size:13px}
+
+.pick{border-radius:8px;padding:6px 10px;margin-top:8px;background:#16213a;font-size:15px}
+.pick .pl{float:right;font-weight:700}.pick.win .pl{color:#ff7a7a}.pick.lose .pl{color:#8d98ad}
+.skip{color:#8d98ad;font-size:13px;margin-top:6px}
+table.days{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 16px}
+table.days th,table.days td{padding:6px 6px;border-bottom:1px solid #1d2a44;text-align:right}
+table.days th{color:#8d98ad;font-weight:400}table.days td:first-child,table.days th:first-child{text-align:left}
+table.days .plus{color:#ff7a7a}table.days tr.sum td{font-weight:700;color:#e8b85a}
+.note{color:#8d98ad;font-size:13px;margin:4px 0 12px}
